@@ -22,7 +22,7 @@ terminal with [true colour support](https://gist.github.com/XVilka/8346728).
 * Arch AUR: 'browsh-bin'. Eg; `yay -S browsh-bin`
 * FreeBSD: [x64]({{base}}_freebsd_amd64) / [386]({{base}}_freebsd_386) / [ARMv6]({{base}}_freebsd_armv6) / [ARMv7]({{base}}_freebsd_armv7)
 * OpenBSD: [x64]({{base}}_openbsd_amd64) / [386]({{base}}_openbsd_386) / [ARMv6]({{base}}_openbsd_armv6) / [ARMv7]({{base}}_openbsd_armv7)
-* Mac OSX: `brew tap browsh-org/homebrew-browsh` or [tar.gz]({{base}}_darwin_amd64.tar.gz)
+* Mac OSX: `brew tap browsh-org/homebrew-browsh` — primarily for Apple Silicon Macs, since Homebrew moved Intel macOS (x86_64) to Tier 3 (unsupported). For Intel macOS or older systems, the direct [darwin_amd64 tar.gz]({{base}}_darwin_amd64.tar.gz) archive or [MacPorts](https://www.macports.org) is recommended
 * Windows: [.exe]({{base}}_windows_amd64.exe) (requires Win 10 or newer) (experimental)
 
 * [Checksums]({{base}}_checksums.txt)
