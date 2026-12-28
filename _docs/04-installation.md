@@ -33,6 +33,8 @@ brew install browsh
 browsh
 ```
 
+Note that Homebrew is primarily for Apple Silicon Macs, since Homebrew moved Intel macOS (x86_64) to Tier 3 (unsupported). For Intel macOS or older systems, the direct [browsh_{{ version }}_darwin_amd64.tar.gz](https://github.com/browsh-org/browsh/releases/download/v{{ version }}/browsh_{{ version }}_darwin_amd64.tar.gz) archive or [MacPorts](https://www.macports.org) is recommended.
+
 Packages such as the `.deb` and `.rpm` versions provide a new `browsh` command.
 So too does the Homebrew command (for OSX users only).
 
